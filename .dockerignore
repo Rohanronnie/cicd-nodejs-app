@@ -1,0 +1,9 @@
+node_modules
+coverage
+.git
+.gitignore
+__tests__
+*.md
+*.log
+.env
+EOF

@@ -8,7 +8,7 @@
     "test": "jest --coverage"
   },
   "jest": {
-  "testEnvironment": "node"
+    "testEnvironment": "node"
   },
   "repository": {
     "type": "git",
@@ -24,5 +24,8 @@
   "devDependencies": {
     "jest": "^30.4.2",
     "supertest": "^7.2.2"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
   }
 }
